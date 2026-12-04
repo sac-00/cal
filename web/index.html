@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cal — métriques par topic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>cal</h1>
+    <p class="subtitle">Récurrence des événements par topic</p>
+  </header>
+
+  <nav id="topics" aria-label="Topics"></nav>
+
+  <main>
+    <section id="calendar-section">
+      <div class="calendar-head">
+        <h2 id="calendar-title"></h2>
+        <span id="calendar-total" class="total"></span>
+      </div>
+      <div class="calendar-scroll">
+        <div id="calendar" role="grid" aria-label="Calendrier d'activité"></div>
+      </div>
+      <div class="legend">
+        <span>Moins</span>
+        <span class="cell lvl0"></span><span class="cell lvl1"></span><span class="cell lvl2"></span><span class="cell lvl3"></span><span class="cell lvl4"></span>
+        <span>Plus</span>
+      </div>
+    </section>
+
+    <section id="day-detail" hidden>
+      <h2 id="day-title"></h2>
+      <ul id="day-events"></ul>
+    </section>
+  </main>
+
+  <div id="tooltip" hidden></div>
+
+  <footer>
+    <p>Source : <code>data/metrics.json</code> — servi par le backend Go (<code>/metrics</code>, <code>/topics</code>)</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
